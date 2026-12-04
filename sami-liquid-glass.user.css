@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           SAMI Liquid Glass
 @namespace      fdu.edu/sami-liquid-glass
-@version        2.3.1
+@version        2.3.2
 @description    Liquid-glass theme for SAMI (FDU's TOPdesk) with Dark and Light modes, in FDU navy and maroon with earth-tone accents. Self-contained: includes TOPdesk Operator Recoloring (MIT, github.com/TOPdesk/operator-recoloring).
 @author         Basil Licop
 @license        MIT
@@ -19,7 +19,7 @@
 @var text on-surface-filter "On surface filter" brightness(0) saturate(100%) invert(97%) sepia(9%) saturate(313%) hue-rotate(333deg) brightness(98%) contrast(93%)
 @var color disabled "Disabled" #2a2f3a
 @var text disabled-filter "Disabled filter" brightness(0) saturate(100%) invert(16%) sepia(15%) saturate(695%) hue-rotate(183deg) brightness(96%) contrast(93%)
-@var color on-disabled "On disabled" #9c958a
+@var color on-disabled "On disabled" #aea79b
 @var text on-disabled-filter "On disabled filter" brightness(0) saturate(100%) invert(59%) sepia(10%) saturate(318%) hue-rotate(358deg) brightness(100%) contrast(88%)
 @var color primary "Primary" #d4a35a
 @var text primary-filter "Primary filter" brightness(0) saturate(100%) invert(66%) sepia(97%) saturate(281%) hue-rotate(348deg) brightness(91%) contrast(82%)
@@ -11515,7 +11515,7 @@
   --lgL-tint: var(--lg-on) rgba(255, 255, 255, 0.55);
   --lg-tint: var(--lgL-tint, rgba(16, 18, 26, 0.58));
   --lgL-tint-hi: var(--lg-on) rgba(112, 39, 61, 0.08);
-  --lg-tint-hi: var(--lgL-tint-hi, rgba(255, 250, 242, 0.12));
+  --lg-tint-hi: var(--lgL-tint-hi, rgba(112, 39, 61, 0.55));
   --lgL-specular: var(--lg-on) radial-gradient(120% 60% at 0% 0%, rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.15) 45%, transparent 70%);
   --lg-specular: var(--lgL-specular, radial-gradient(120% 60% at 0% 0%, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.04) 45%, transparent 70%));
   --lgL-rim: var(--lg-on) linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.55) 30%, rgba(40, 51, 74, 0.12) 60%, rgba(255, 255, 255, 0.85));
@@ -11539,9 +11539,9 @@
   --lgL-tile-icon: var(--lgL-primary-filter);
   --lg-tile-icon: var(--lgL-tile-icon, var(--on-surface-filter));
   --lgL-btn-bg: var(--lg-on) linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.60));
-  --lg-btn-bg: var(--lgL-btn-bg, linear-gradient(180deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04)));
+  --lg-btn-bg: var(--lgL-btn-bg, linear-gradient(180deg, rgba(52, 57, 74, 0.88), rgba(26, 29, 39, 0.84)));
   --lgL-btn-bg-hover: var(--lg-on) linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(246, 236, 238, 0.90));
-  --lg-btn-bg-hover: var(--lgL-btn-bg-hover, linear-gradient(180deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.08)));
+  --lg-btn-bg-hover: var(--lgL-btn-bg-hover, linear-gradient(180deg, rgba(66, 72, 92, 0.92), rgba(34, 38, 50, 0.88)));
   --lgL-btn-shadow: var(--lg-on) inset 0 1px 0 rgba(255, 255, 255, 1), 0 2px 8px rgba(40, 51, 74, 0.12);
   --lg-btn-shadow: var(--lgL-btn-shadow, inset 0 1px 0 rgba(255, 255, 255, 0.30), 0 2px 8px rgba(0, 0, 0, 0.30));
   --lgL-side-bg: var(--lg-on) rgba(255, 255, 255, 0.45);
@@ -11553,7 +11553,7 @@
   --lgL-head-bg: var(--lg-on) linear-gradient(180deg, rgba(255, 255, 255, 0.70), rgba(255, 255, 255, 0.45));
   --lg-head-bg: var(--lgL-head-bg, linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)));
   --lgL-menu-btn-bg: var(--lg-on) radial-gradient(90% 80% at 30% 0%, rgba(255, 255, 255, 0.9), transparent 60%), linear-gradient(135deg, rgba(112, 39, 61, 0.16), rgba(212, 163, 90, 0.16));
-  --lg-menu-btn-bg: var(--lgL-menu-btn-bg, radial-gradient(90% 80% at 30% 0%, rgba(255, 255, 255, 0.30), transparent 60%), linear-gradient(135deg, rgba(112, 39, 61, 0.85), rgba(184, 103, 74, 0.75)));
+  --lg-menu-btn-bg: var(--lgL-menu-btn-bg, radial-gradient(90% 80% at 30% 0%, rgba(255, 255, 255, 0.16), transparent 60%), linear-gradient(135deg, rgba(112, 39, 61, 0.95), rgba(128, 62, 52, 0.92)));
   --lgL-menu-btn-shadow: var(--lg-on) inset 0 1px 0 #fff, inset 0 0 0 1px rgba(112, 39, 61, 0.25), 0 4px 12px rgba(112, 39, 61, 0.15);
   --lg-menu-btn-shadow: var(--lgL-menu-btn-shadow, inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 4px 14px rgba(112, 39, 61, 0.45));
   --lgL-tab-bg: var(--lg-on) linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.70));
@@ -11710,4 +11710,41 @@ div[rt] a:hover, [guielement="crt-content-label"] a:hover, [guielement="pt-memo"
 [guielement="toplevelwindow"] > [mstyles~="header_bar"]:is([style*="left:170px"],[style*="left: 170px"]) > div:not([mstyles]):not([style*="width:1px"]):not([style*="width: 1px"]) { width: calc(100% - 128px) !important; }
 [guielement="toplevelwindow"] > [mstyles~="header_bar"]:is([style*="left:170px"],[style*="left: 170px"]) > [mstyles~="header_menu_bar"] { left: auto !important; right: 44px !important; }
 [guielement="toplevelwindow"] > [mstyles~="content_area"]:is([style*="left:170px"],[style*="left: 170px"]) > iframe { width: 100% !important; }
+}
+
+/* Readability guard: keeps buttons, card tabs and disabled states readable in both modes. Some TOPdesk screens colour buttons through a --bg-color variable, and when a page-specific rule reaches another page (for example if SAMI is added under "Custom included sites" in Stylus), the Submit button could end up as white text on a light background. The :not(#lg-x) parts only add weight so these rules win over the glass ones. */
+@-moz-document url-prefix("https://sami.fdu.edu/") {
+/* Main action buttons: Save, Submit, Send, OK */
+[mtype="button"]:is([guielement="preferred_button"], [mstyles~="default-button"], [mstyles~="blue"], [mstyles~="orange"]):not(#lg-x),
+[guielement="toolbar_button"]:is([mstyles~="default-button"], [mstyles~="blue"], [mstyles~="orange"]):not(#lg-x) {
+  --bg-color: var(--primary) !important; --border-color: var(--primary) !important; --text-color: var(--on-primary) !important; --filter: var(--on-primary-filter) !important;
+  background: var(--primary) !important; border-color: var(--primary) !important; color: var(--on-primary) !important; opacity: 1 !important;
+}
+[mtype="button"]:is([guielement="preferred_button"], [mstyles~="default-button"], [mstyles~="blue"], [mstyles~="orange"]):not(#lg-x):hover,
+[guielement="toolbar_button"]:is([mstyles~="default-button"], [mstyles~="blue"], [mstyles~="orange"]):not(#lg-x):hover {
+  --bg-color: var(--primary-muted) !important; --border-color: var(--primary-muted) !important;
+  background: var(--primary-muted) !important; border-color: var(--primary-muted) !important;
+}
+:is([mtype="button"]:is([guielement="preferred_button"], [mstyles~="default-button"], [mstyles~="blue"], [mstyles~="orange"]), [guielement="toolbar_button"]:is([mstyles~="default-button"], [mstyles~="blue"], [mstyles~="orange"])) :is([mtype="label"], [guielement="toolbar_button_label"]) { color: var(--on-primary) !important; }
+/* Red (delete) buttons */
+:is([mtype="button"], [guielement="toolbar_button"])[mstyles~="red"]:not(#lg-x) {
+  --bg-color: var(--error) !important; --border-color: var(--error) !important; --text-color: var(--on-error) !important; --filter: var(--on-error-filter) !important;
+  background: var(--error) !important; border-color: var(--error) !important; color: var(--on-error) !important;
+}
+:is([mtype="button"], [guielement="toolbar_button"])[mstyles~="red"] :is([mtype="label"], [guielement="toolbar_button_label"]) { color: var(--on-error) !important; }
+
+/* Disabled buttons of every kind: solid muted capsule, readable grey text, no fading */
+:is([mtype="button"], [guielement="toolbar_button"], [guielement="toolbar_menu_button"]):is([disabled="true"], [mstyles~="disabled"]):not(#lg-x),
+button:disabled:not(#lg-x) {
+  --bg-color: var(--disabled) !important; --border-color: var(--on-disabled) !important; --text-color: var(--on-disabled) !important; --filter: var(--on-disabled-filter) !important;
+  background: var(--disabled) !important; border-color: var(--on-disabled) !important; color: var(--on-disabled) !important;
+  opacity: 1 !important; box-shadow: none !important;
+}
+:is([mtype="button"], [guielement="toolbar_button"], [guielement="toolbar_menu_button"]):is([disabled="true"], [mstyles~="disabled"]) :is([mtype="label"], [guielement="toolbar_button_label"]),
+button:disabled :is([mtype="label"], span) { color: var(--on-disabled) !important; opacity: 1 !important; }
+
+/* Card tabs (General, Planner, Activities...): stay on glass when hovered instead of flipping to a dark block */
+button[mtype="tabbutton"]:not(#lg-x) { --bg-color: transparent !important; --text-color: var(--on-background) !important; --border-color: transparent !important; }
+button[mtype="tabbutton"]:not(#lg-x):hover { --bg-color: var(--lg-tint-hi) !important; --text-color: var(--on-background) !important; }
+button[mtype="tabbutton"]:not(#lg-x):active { --bg-color: var(--lg-tint-hi) !important; }
 }
