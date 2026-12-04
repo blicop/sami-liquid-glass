@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           SAMI Liquid Glass
 @namespace      fdu.edu/sami-liquid-glass
-@version        2.3.2
+@version        2.3.3
 @description    Liquid-glass theme for SAMI (FDU's TOPdesk) with Dark and Light modes, in FDU navy and maroon with earth-tone accents. Self-contained: includes TOPdesk Operator Recoloring (MIT, github.com/TOPdesk/operator-recoloring).
 @author         Basil Licop
 @license        MIT
@@ -11747,4 +11747,9 @@ button:disabled :is([mtype="label"], span) { color: var(--on-disabled) !importan
 button[mtype="tabbutton"]:not(#lg-x) { --bg-color: transparent !important; --text-color: var(--on-background) !important; --border-color: transparent !important; }
 button[mtype="tabbutton"]:not(#lg-x):hover { --bg-color: var(--lg-tint-hi) !important; --text-color: var(--on-background) !important; }
 button[mtype="tabbutton"]:not(#lg-x):active { --bg-color: var(--lg-tint-hi) !important; }
+}
+
+/* Gantt bars on the project and change Planning tab: the base layer fades TOPdesk's weekend/out-of-hours shading layer to 10%, but on the project planner the activity bars sit inside a layer of the same kind, so the bars faded to 10% too. Keep that layer fully visible. */
+@-moz-document url-prefix("https://sami.fdu.edu/") {
+[guielement="planner_container"] [guielement="planner_draw_area"] > [mtype="group"]:not([guielement]):has([guielement="planner_item_control"], [guielement="planner_background_row"]) { opacity: 1 !important; background-color: transparent !important; }
 }
