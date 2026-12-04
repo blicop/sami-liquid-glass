@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           SAMI Liquid Glass
 @namespace      fdu.edu/sami-liquid-glass
-@version        2.3.3
+@version        2.3.4
 @description    Liquid-glass theme for SAMI (FDU's TOPdesk) with Dark and Light modes, in FDU navy and maroon with earth-tone accents. Self-contained: includes TOPdesk Operator Recoloring (MIT, github.com/TOPdesk/operator-recoloring).
 @author         Basil Licop
 @license        MIT
@@ -11752,4 +11752,11 @@ button[mtype="tabbutton"]:not(#lg-x):active { --bg-color: var(--lg-tint-hi) !imp
 /* Gantt bars on the project and change Planning tab: the base layer fades TOPdesk's weekend/out-of-hours shading layer to 10%, but on the project planner the activity bars sit inside a layer of the same kind, so the bars faded to 10% too. Keep that layer fully visible. */
 @-moz-document url-prefix("https://sami.fdu.edu/") {
 [guielement="planner_container"] [guielement="planner_draw_area"] > [mtype="group"]:not([guielement]):has([guielement="planner_item_control"], [guielement="planner_background_row"]) { opacity: 1 !important; background-color: transparent !important; }
+}
+
+/* Ticket and change lists: the filter link under the list title and the small link in the bottom-right corner showed as solid maroon blocks with their text hidden. A link rule meant for the marketplace widget can reach these pages, so keep them as plain links. */
+@-moz-document url-prefix("https://sami.fdu.edu/") {
+body[cardtype="grid"] a, body[cardtype="grid"] a:hover, body[cardtype="grid"] a:active { background-color: transparent; border-color: transparent; }
+body[cardtype="grid"] .topbar .filter > a { color: var(--primary) !important; }
+body[cardtype="grid"] .bottombar a.secretlink { color: var(--on-background) !important; }
 }
